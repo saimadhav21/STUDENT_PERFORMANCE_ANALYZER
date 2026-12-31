@@ -1,0 +1,6 @@
+studentId|name|branch|year|section|contact|createdAt
+s101|ramu|CSE|1|A|7896576456|N/A
+s102|surya|MECHANICAL|2|A|9432456789|N/A
+s103|shiva|ECE|1|B`|9087564567|N/A
+s104|randeep|IT|2|B|6789234512|N/A
+s105|rakesh|MECH|4|B|8790125634|N/A

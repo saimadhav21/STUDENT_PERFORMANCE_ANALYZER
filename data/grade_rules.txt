@@ -1,0 +1,9 @@
+grade|minAverage|remark
+PASS_MARK|40.0|Minimum mark required per subject
+A+|90.0|PASS
+A|80.0|PASS
+B+|70.0|PASS
+B|60.0|PASS
+C|50.0|PASS
+D|40.0|PASS
+F|0.0|FAIL
